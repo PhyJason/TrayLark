@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 714" width="1120" height="714" role="img" aria-label="TrayLark 云雀启动器界面示意">
+<defs>
+  <linearGradient id="bg" x2="0.95" y2="1"><stop stop-color="#f6f9f5"/><stop offset="1" stop-color="#e8f0e9"/></linearGradient>
+  <linearGradient id="gr" x2="1" y2=".3"><stop stop-color="#092f2a"/><stop offset="1" stop-color="#105147"/></linearGradient>
+  <clipPath id="clip"><rect x="44" y="102" width="1032" height="208" rx="24"/></clipPath>
+</defs>
+<rect width="1120" height="714" rx="32" fill="url(#bg)"/>
+<g font-family="Segoe UI, Microsoft YaHei UI, Noto Sans CJK SC, sans-serif" fill="#132f2a">
+<g transform="translate(44 28) scale(.1875)"><path fill="#093F36" d="M59 0 H197 A59 59 0 0 1 256 59 V197 A59 59 0 0 1 197 256 H59 A59 59 0 0 1 0 197 V59 A59 59 0 0 1 59 0 Z"/><path fill="#74DDBB" d="M110 127 Q83 122 38 86 Q55 122 96 144 L117 147 Z"/><path fill="#B6ED8B" d="M98 144 L28 188 L102 169 L79 208 L143 164 Z"/><path fill="#D7FC86" d="M99 144 Q74 101 68 36 Q114 55 149 108 Q157 86 183 82 L174 73 Q199 71 207 88 L232 93 L204 105 Q185 161 130 168 L96 169 Z"/><path fill="#093F36" d="M185 93 A5 5 0 1 1 195 93 A5 5 0 1 1 185 93 Z"/><path fill="#0C5140" d="M100 143 L157 124 Q141 145 96 155 L81 159 Z"/></g>
+<text x="106" y="64" font-family="Segoe UI,Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1.5">TrayLark</text>
+<path d="M278 40 v24" stroke="#b1c7be"/>
+<text x="301" y="59" font-size="19" fill="#47675b">云雀启动器　/　1.4</text>
+<text x="830" y="59" font-size="18">使用教程</text>
+<text x="936" y="59" font-size="18">设置</text>
+<path d="M1009 52h18m30-8l16 16m-16 0l16-16" stroke="#2c5348" stroke-width="2"/>
+<rect x="44" y="102" width="1032" height="208" rx="24" fill="url(#gr)"/>
+<g clip-path="url(#clip)" fill="none">
+<path d="M328 192.0 C430 268.0 453 65.0 520 152.0 S662 135.0 776 120.0 S957 318.0 1110 240.0" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 192.9 C430 268.9 453 67.9 520 155.0 S662 140.4 776 123.3 S957 312.7 1110 241.3" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 193.9 C430 269.8 453 70.7 520 158.0 S662 145.8 776 126.7 S957 307.4 1110 242.7" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 194.8 C430 270.7 453 73.6 520 161.0 S662 151.2 776 130.0 S957 302.1 1110 244.0" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 195.8 C430 271.7 453 76.4 520 164.0 S662 156.6 776 133.4 S957 296.9 1110 245.4" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 196.8 C430 272.6 453 79.3 520 167.0 S662 162.0 776 136.7 S957 291.6 1110 246.7" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 197.7 C430 273.5 453 82.1 520 170.0 S662 167.4 776 140.1 S957 286.3 1110 248.1" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 198.7 C430 274.4 453 85.0 520 173.0 S662 172.8 776 143.4 S957 281.0 1110 249.4" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 199.6 C430 275.3 453 87.9 520 176.0 S662 178.2 776 146.7 S957 275.7 1110 250.7" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 200.6 C430 276.2 453 90.7 520 179.0 S662 183.6 776 150.1 S957 270.4 1110 252.1" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 201.5 C430 277.1 453 93.6 520 182.0 S662 189.0 776 153.4 S957 265.1 1110 253.4" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 202.4 C430 278.1 453 96.4 520 185.0 S662 194.4 776 156.8 S957 259.9 1110 254.8" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 203.4 C430 279.0 453 99.3 520 188.0 S662 199.8 776 160.1 S957 254.6 1110 256.1" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 204.3 C430 279.9 453 102.1 520 191.0 S662 205.2 776 163.5 S957 249.3 1110 257.5" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 205.3 C430 280.8 453 105.0 520 194.0 S662 210.6 776 166.8 S957 244.0 1110 258.8" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 206.2 C430 281.7 453 107.9 520 197.0 S662 216.0 776 170.1 S957 238.7 1110 260.1" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 207.2 C430 282.6 453 110.7 520 200.0 S662 221.4 776 173.5 S957 233.4 1110 261.5" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 208.2 C430 283.5 453 113.6 520 203.0 S662 226.8 776 176.8 S957 228.1 1110 262.8" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 209.1 C430 284.5 453 116.4 520 206.0 S662 232.2 776 180.2 S957 222.9 1110 264.2" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 210.1 C430 285.4 453 119.3 520 209.0 S662 237.6 776 183.5 S957 217.6 1110 265.5" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 211.0 C430 286.3 453 122.1 520 212.0 S662 243.0 776 186.9 S957 212.3 1110 266.9" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 211.9 C430 287.2 453 125.0 520 215.0 S662 248.4 776 190.2 S957 207.0 1110 268.2" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 212.9 C430 288.1 453 127.9 520 218.0 S662 253.8 776 193.5 S957 201.7 1110 269.5" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 213.8 C430 289.0 453 130.7 520 221.0 S662 259.2 776 196.9 S957 196.4 1110 270.9" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 214.8 C430 289.9 453 133.6 520 224.0 S662 264.6 776 200.2 S957 191.1 1110 272.2" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 215.8 C430 290.9 453 136.4 520 227.0 S662 270.0 776 203.6 S957 185.9 1110 273.6" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 216.7 C430 291.8 453 139.3 520 230.0 S662 275.4 776 206.9 S957 180.6 1110 274.9" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 217.7 C430 292.7 453 142.1 520 233.0 S662 280.8 776 210.3 S957 175.3 1110 276.3" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 218.6 C430 293.6 453 145.0 520 236.0 S662 286.2 776 213.6 S957 170.0 1110 277.6" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 219.6 C430 294.5 453 147.9 520 239.0 S662 291.6 776 216.9 S957 164.7 1110 278.9" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 220.5 C430 295.4 453 150.7 520 242.0 S662 297.0 776 220.3 S957 159.4 1110 280.3" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 221.4 C430 296.3 453 153.6 520 245.0 S662 302.4 776 223.6 S957 154.1 1110 281.6" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 222.4 C430 297.3 453 156.4 520 248.0 S662 307.8 776 227.0 S957 148.9 1110 283.0" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 223.3 C430 298.2 453 159.3 520 251.0 S662 313.2 776 230.3 S957 143.6 1110 284.3" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 224.3 C430 299.1 453 162.1 520 254.0 S662 318.6 776 233.7 S957 138.3 1110 285.7" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+<path d="M328 225.2 C430 300.0 453 165.0 520 257.0 S662 324.0 776 237.0 S957 133.0 1110 287.0" stroke="#9af7c4" opacity=".17" stroke-width="1.2"/>
+</g>
+<circle fill="#d5fb86" cx="85" cy="146" r="5.5"/>
+<text x="102" y="152" font-size="17" fill="#effaf3">本地端口可用<tspan fill="#9bc5b3">　/　MIXED</tspan></text>
+<text x="77" y="208" font-family="Consolas,monospace" font-size="39" font-weight="700" letter-spacing="-1.4" fill="white">127.0.0.1:7890</text>
+<rect x="78" y="232" width="126" height="47" rx="12" fill="#d6fb85"/><rect x="218" y="232" width="126" height="47" rx="12" fill="#22574e" stroke="#609184"/>
+<g font-size="17" text-anchor="middle" font-weight="600"><text x="141" y="262">测延迟</text><text x="281" y="262" fill="#f2fff9">代理设置</text></g>
+<rect x="480" y="120" width="575" height="172" rx="17" fill="#103e36" fill-opacity=".93" stroke="#467e71"/>
+<text x="504" y="153" fill="#aad5c5" font-size="16">代理落地 IP</text>
+<text x="504" y="184" fill="white" font-size="21" font-weight="600">点击查询出口地址与地区</text>
+<rect x="910" y="142" width="120" height="42" rx="10" fill="#2c594c"/>
+<text x="970" y="169" fill="white" font-size="17" text-anchor="middle">查询 IP</text>
+<path d="M504 206h524" stroke="#427364"/>
+<text x="504" y="236" font-weight="600" font-size="17" fill="#aad5c5">GitHub</text><text x="504" y="270" font-weight="700" font-size="26" fill="#dafb93">— ms</text>
+<text x="639" y="236" font-weight="600" font-size="17" fill="#aad5c5">Google</text><text x="639" y="270" font-weight="700" font-size="26" fill="#dafb93">— ms</text>
+<text x="774" y="236" font-weight="600" font-size="17" fill="#aad5c5">OpenAI</text><text x="774" y="270" font-weight="700" font-size="26" fill="#dafb93">— ms</text>
+<text x="909" y="236" font-weight="600" font-size="17" fill="#aad5c5">YouTube</text><text x="909" y="270" font-weight="700" font-size="26" fill="#dafb93">— ms</text>
+<text x="44" y="363" font-weight="700" font-size="24">我的应用</text><text x="1075" y="363" font-size="17" text-anchor="end" fill="#59766a">独立代理已开启　3 / 3</text>
+<g transform="translate(44 391)">
+<rect width="332" height="289" rx="19" stroke="#d6e3db" fill="white"/>
+<rect x="22" y="21" width="47" height="47" rx="14" fill="#176dc9"/><text x="45.5" y="54" fill="white" font-size="27" font-weight="700" text-anchor="middle">A</text>
+<text x="309" y="50" text-anchor="end" font-size="16" fill="#60776d">○　未启动</text>
+<text x="22" y="108" font-size="26" font-weight="700">Antigravity</text>
+<text x="22" y="135" fill="#688075" font-size="16">antigravity.google</text>
+<text x="22" y="177" font-size="17">独立代理</text>
+<rect x="264" y="156" width="45" height="25" rx="12.5" fill="#008260"/><circle cx="296.5" cy="168.5" r="9.5" fill="white"/>
+<rect x="22" y="199" width="155" height="44" rx="11" fill="#e8f3eb"/><rect x="187" y="199" width="122" height="44" rx="11" fill="#fbefec"/>
+<g text-anchor="middle" font-size="17" font-weight="600"><text x="99" y="227">启动　↗</text><text x="248" y="227" fill="#b17b72">结束进程</text>
+<text x="166" y="272" font-size="15" fill="#2d5d50">快捷方式与启动参数  ↗</text></g>
+</g>
+<g transform="translate(394 391)">
+<rect width="332" height="289" rx="19" stroke="#d6e3db" fill="white"/>
+<rect x="22" y="21" width="47" height="47" rx="14" fill="#123e36"/><text x="45.5" y="54" fill="white" font-size="27" font-weight="700" text-anchor="middle">C</text>
+<text x="309" y="50" text-anchor="end" font-size="16" fill="#60776d">○　未启动</text>
+<text x="22" y="108" font-size="26" font-weight="700">Codex</text>
+<text x="22" y="135" fill="#688075" font-size="16">chatgpt.com</text>
+<text x="22" y="177" font-size="17">独立代理</text>
+<rect x="264" y="156" width="45" height="25" rx="12.5" fill="#008260"/><circle cx="296.5" cy="168.5" r="9.5" fill="white"/>
+<rect x="22" y="199" width="155" height="44" rx="11" fill="#e8f3eb"/><rect x="187" y="199" width="122" height="44" rx="11" fill="#fbefec"/>
+<g text-anchor="middle" font-size="17" font-weight="600"><text x="99" y="227">启动　↗</text><text x="248" y="227" fill="#b17b72">结束进程</text>
+<text x="166" y="272" font-size="15" fill="#2d5d50">诊断启动入口</text></g>
+</g>
+<g transform="translate(744 391)">
+<rect width="332" height="289" rx="19" stroke="#d6e3db" fill="white"/>
+<rect x="22" y="21" width="47" height="47" rx="14" fill="#6856cf"/><text x="45.5" y="54" fill="white" font-size="27" font-weight="700" text-anchor="middle">G</text>
+<text x="309" y="50" text-anchor="end" font-size="16" fill="#60776d">○　未启动</text>
+<text x="22" y="108" font-size="26" font-weight="700">Gemini</text>
+<text x="22" y="135" fill="#688075" font-size="16">原生版 · 仅环境变量</text>
+<text x="22" y="177" font-size="17">独立代理</text>
+<rect x="264" y="156" width="45" height="25" rx="12.5" fill="#008260"/><circle cx="296.5" cy="168.5" r="9.5" fill="white"/>
+<rect x="22" y="199" width="155" height="44" rx="11" fill="#e8f3eb"/><rect x="187" y="199" width="122" height="44" rx="11" fill="#fbefec"/>
+<g text-anchor="middle" font-size="17" font-weight="600"><text x="99" y="227">启动　↗</text><text x="248" y="227" fill="#b17b72">结束进程</text>
+<text x="166" y="272" font-size="15" fill="#2d5d50">代理网页版  ↗</text></g>
+</g>
+</g></svg>

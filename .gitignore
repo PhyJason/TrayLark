@@ -1,0 +1,11 @@
+/build/
+/dist/
+.vs/
+*.user
+*.log
+*.error
+*.lnk
+*.tmp
+settings*.xml
+.env
+.env.*

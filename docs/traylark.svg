@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="TrayLark">
+  <path fill="#093F36" d="M59 0 H197 A59 59 0 0 1 256 59 V197 A59 59 0 0 1 197 256 H59 A59 59 0 0 1 0 197 V59 A59 59 0 0 1 59 0 Z"/>
+  <path fill="#74DDBB" d="M110 127 Q83 122 38 86 Q55 122 96 144 L117 147 Z"/>
+  <path fill="#B6ED8B" d="M98 144 L28 188 L102 169 L79 208 L143 164 Z"/>
+  <path fill="#D7FC86" d="M99 144 Q74 101 68 36 Q114 55 149 108 Q157 86 183 82 L174 73 Q199 71 207 88 L232 93 L204 105 Q185 161 130 168 L96 169 Z"/>
+  <path fill="#093F36" d="M185 93 A5 5 0 1 1 195 93 A5 5 0 1 1 185 93 Z"/>
+  <path fill="#0C5140" d="M100 143 L157 124 Q141 145 96 155 L81 159 Z"/>
+</svg>
