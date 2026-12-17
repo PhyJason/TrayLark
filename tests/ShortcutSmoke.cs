@@ -73,11 +73,14 @@ partial class TrayLark
         string dir = Directory.CreateDirectory(Join(root, "起始 位置")).FullName;
         string test = Join(root, "反重力 sample.lnk");
         dynamic shell = Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
-        dynamic lnk = shell.CreateShortcut(test);
+        // WScript may use the system code page for Save. Copy via Unicode file APIs.
+        string stagingLink = Join(root, "fixture.lnk");
+        dynamic lnk = shell.CreateShortcut(stagingLink);
         lnk.TargetPath = receiver;
         lnk.Arguments = "--remote-debugging-port=0 --remote-debugging-address=127.0.0.1 \"two words\"";
         lnk.WorkingDirectory = dir;
         lnk.Save();
+        File.Copy(stagingLink, test, true);
         byte[] before = File.ReadAllBytes(test);
         var entry = ReadAgy(test);
         Verify(entry.Target == receiver && entry.Directory == dir, "Unicode link target and Start in");
@@ -130,6 +133,7 @@ partial class TrayLark
         t.agyExtra = "--second";
         lnk.Arguments = "--changed";
         lnk.Save();
+        File.Copy(stagingLink, test, true);
         await t.Run(0);
         if (!File.Exists(Join(root,"second.txt"))) throw new Exception(t.Get<TextBox>("Logs").Text);
         result = File.ReadAllLines(Join(root, "second.txt"));
