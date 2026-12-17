@@ -1,5 +1,8 @@
 // Compile this partial class into a separate smoke-test runner, never into the distributed EXE.
 using System;
+using System.Runtime.InteropServices;
+using System.Runtime.InteropServices.ComTypes;
+using System.Text;
 using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
@@ -24,6 +27,35 @@ class Smoke
 
 partial class TrayLark
 {
+    [ComImport, Guid("00021401-0000-0000-C000-000000000046")]
+    class ShellLinkObject { }
+
+    [ComImport, Guid("000214F9-0000-0000-C000-000000000046"),
+     InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+    interface IShellLinkW
+    {
+        [PreserveSig]
+        int GetPath([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder path, int capacity,
+                    IntPtr findData, uint flags);
+        void GetIDList(out IntPtr idList);
+        void SetIDList(IntPtr idList);
+        void GetDescription([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder text, int capacity);
+        void SetDescription([MarshalAs(UnmanagedType.LPWStr)] string text);
+        void GetWorkingDirectory([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder path, int capacity);
+        void SetWorkingDirectory([MarshalAs(UnmanagedType.LPWStr)] string path);
+        void GetArguments([Out, MarshalAs(UnmanagedType.LPWStr)] StringBuilder args, int capacity);
+        void SetArguments([MarshalAs(UnmanagedType.LPWStr)] string args);
+        void GetHotkey(out short key);
+        void SetHotkey(short key);
+        void GetShowCmd(out int cmd);
+        void SetShowCmd(int cmd);
+        void GetIconLocation(IntPtr path, int size, out int index);
+        void SetIconLocation([MarshalAs(UnmanagedType.LPWStr)] string path, int index);
+        void SetRelativePath([MarshalAs(UnmanagedType.LPWStr)] string path, uint reserved);
+        void Resolve(IntPtr window, uint flags);
+        void SetPath([MarshalAs(UnmanagedType.LPWStr)] string path);
+    }
+
     static void Verify(bool ok, string note)
     {
         if (!ok) throw new Exception("FAIL: " + note);
@@ -72,15 +104,12 @@ partial class TrayLark
         File.Copy(@"build\tests\Receiver.exe", receiver);
         string dir = Directory.CreateDirectory(Join(root, "起始 位置")).FullName;
         string test = Join(root, "反重力 sample.lnk");
-        dynamic shell = Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
-        // WScript may use the system code page for Save. Copy via Unicode file APIs.
-        string stagingLink = Join(root, "fixture.lnk");
-        dynamic lnk = shell.CreateShortcut(stagingLink);
-        lnk.TargetPath = receiver;
-        lnk.Arguments = "--remote-debugging-port=0 --remote-debugging-address=127.0.0.1 \"two words\"";
-        lnk.WorkingDirectory = dir;
-        lnk.Save();
-        File.Copy(stagingLink, test, true);
+        // WScript.Shell loses Unicode paths on non-Chinese Windows runners.
+        var lnk = (IShellLinkW)new ShellLinkObject();
+        lnk.SetPath(receiver);
+        lnk.SetWorkingDirectory(dir);
+        lnk.SetArguments("--remote-debugging-port=0 --remote-debugging-address=127.0.0.1 \"two words\"");
+        ((IPersistFile)lnk).Save(test, true);
         byte[] before = File.ReadAllBytes(test);
         var entry = ReadAgy(test);
         Verify(entry.Target == receiver && entry.Directory == dir, "Unicode link target and Start in");
@@ -131,9 +160,9 @@ partial class TrayLark
         Verify(File.ReadAllBytes(test).SequenceEqual(before), "source .lnk byte-for-byte unchanged");
         t.proxy[0] = false;
         t.agyExtra = "--second";
-        lnk.Arguments = "--changed";
-        lnk.Save();
-        File.Copy(stagingLink, test, true);
+        lnk.SetArguments("--changed");
+        ((IPersistFile)lnk).Save(test, true);
+        Marshal.FinalReleaseComObject(lnk);
         await t.Run(0);
         if (!File.Exists(Join(root,"second.txt"))) throw new Exception(t.Get<TextBox>("Logs").Text);
         result = File.ReadAllLines(Join(root, "second.txt"));
