@@ -1,23 +1,36 @@
-<p align="center"><img src="docs/traylark.svg" alt="TrayLark" width="84" /></p>
+![三条启动线路汇合后分开](./assets/line.png)
 
-<h1 align="center">TrayLark · 云雀启动器</h1>
-<p align="center">给 Antigravity、Codex 和 Gemini 分别选择网络路径。</p>
-<p align="center"><b>Windows 10 / 11 x64</b>　 · 　.NET Framework 4.8　 · 　MIT</p>
-<p align="center"><a href="https://github.com/PhyJason/TrayLark/releases"><b>下载 Windows 便携版</b></a>　 · 　<a href="https://github.com/PhyJason/TrayLark/actions/workflows/build.yml">构建与测试</a>　 · 　<a href="https://github.com/PhyJason/TrayLark/issues">反馈问题</a></p>
+# TrayLark · 云雀启动器
 
-![TrayLark 主界面示意，状态和图标为示例](docs/overview.svg)
+TrayLark 是基于 C#、WPF 和 .NET Framework 4.8 开发的 Windows 托盘启动器。它集中管理 Antigravity、Codex 和 Gemini 的启动入口，支持按应用配置本地代理，无需更改系统代理设置。
 
-TrayLark 从 Windows 托盘单独启动应用。需要走代理的应用可以使用本机 HTTP、SOCKS5 或混合端口，其余应用沿用原来的网络设置。无需开启系统代理或 TUN。请自行运行提供本机端口的代理客户端。
+**[下载 Windows x64 便携版](https://github.com/PhyJason/TrayLark/releases/tag/v1.4.0)** · v1.4.0 预发行 · [快速开始](#快速开始)
 
-> **1.4.0 预发行版**　Gemini 原生版可能无法加载或发送消息。遇到这种情况，请使用「代理网页版」。网页窗口使用独立的浏览器配置，需要单独登录。
+## 实际效果
+
+[![上方查看端口，下方给每个应用单独切换代理，点图查看原尺寸](./assets/traylark-preview.png)](./assets/traylark-preview.png)
+
+应用卡片中的「独立代理」开关在下次启动时生效。上图由程序渲染，端口和进程状态均为示例数据。
+
+## 典型场景
+
+对于已配置启动参数的 Antigravity 快捷方式，可将 `.lnk` 文件拖入设置页。TrayLark 通过 Windows Shell 的 `IShellLinkW` 接口读取目标路径、原始参数和工作目录，在启动时合并追加参数，保留原文件。
 
 ## 快速开始
+
+运行环境为 Windows 10 / 11 x64 和 .NET Framework 4.8。首次运行后，主窗口显示各应用的启动卡片。仅需启动应用时可关闭独立代理。
 
 1. 在 [Releases](https://github.com/PhyJason/TrayLark/releases) 选择附件 `TrayLark-1.4.0-windows-x64.zip`。将便携包解压到固定文件夹，退出正在运行的旧版 Trio 或 TrayLark 启动器，双击 `TrayLark.exe`。应用本身不需要管理员权限。可以在设置中点「创建 TrayLark 桌面快捷方式」，它会新建 `TrayLark.lnk`，同名入口指向别处时不会覆盖。
 2. 让代理软件在本机监听。点「代理设置」，选混合端口、HTTP 或 SOCKS5，填写相应端口并保存。默认值为 `127.0.0.1:7890`。支持无需认证的本机回环代理，不需要填写代理软件路径。
 3. 在应用卡片上单独打开或关闭「独立代理」。首次使用时，检查自动查找出的入口。如果某个应用未安装，可跳过。点击「浏览」手动指定，点「自动」重新查找。
 4. 点击要使用的应用的「启动」。已运行时，按钮会切换到现有窗口。保存工作后，通过应用自身的退出菜单完全退出，再启动，才能使用新的参数与代理。右上角 × 将 TrayLark 收到托盘，右键托盘可退出。
 5. 「结束进程」会直接终止当前 Windows 会话中匹配的进程，没有二次确认，可能丢失未保存内容。登录自启仅启动 TrayLark，系统中的其他启动任务仍独立生效。
+
+## 状态与限制
+
+[Windows 测试](https://github.com/PhyJason/TrayLark/actions/runs/49981708974)使用临时接收程序检查参数、代理环境和中文路径。未验证 Codex 账户联网。Gemini 原生版可能无法加载或发消息，可试「代理网页版」，需要单独登录。便携包未签名。
+
+[构建记录](https://github.com/PhyJason/TrayLark/actions/workflows/build.yml) · [反馈问题](https://github.com/PhyJason/TrayLark/issues) · [MIT](LICENSE)
 
 ## 反重力快捷方式与启动参数
 
@@ -64,7 +77,7 @@ TrayLark 从 Windows 托盘单独启动应用。需要走代理的应用可以�
 
 ## 构建与验证
 
-下载源码后，双击 `Start-TrayLark.cmd` 可在本机首次编译并打开程序。修改代码后运行 `build.cmd` 重新构建。如果只想使用软件，下载发行版的 Windows x64 便携包即可。
+下载源码后，双击 `Start-TrayLark.cmd` 可在本机首次编译并打开程序。修改代码后运行 `build.cmd` 重新构建。Windows x64 便携版无需本地编译。
 
 在 Windows x64 的 PowerShell 中依次执行下列命令。每一步成功后再继续。
 
